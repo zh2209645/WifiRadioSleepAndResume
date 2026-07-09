@@ -1,0 +1,8 @@
+/build/
+/.omo/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.user
+*.suo
